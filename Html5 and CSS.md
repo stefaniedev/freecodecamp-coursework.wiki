@@ -1,4 +1,3 @@
-# HTML5 & CSS
 -- Coded with 💗 by Stefanie Feltman
 
 ## Social Media
