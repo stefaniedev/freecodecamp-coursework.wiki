@@ -5,8 +5,8 @@
 3. [Applied Visual Design](https://github.com/stefaniedev/freecodecamp-coursework/wiki/Applied-Visual-Design)
 4. [Applied Accessibility](https://github.com/stefaniedev/freecodecamp-coursework/wiki/Applied-Accessibility)
 5. [Responsive Web Design Principles](https://github.com/stefaniedev/freecodecamp-coursework/wiki/Responsive-Web-Design-Principles)
-6. [CSS Flexbox]()
-7. [CSS Grid]()
+6. [CSS Flexbox](https://github.com/stefaniedev/freecodecamp-coursework/wiki/CSS-Flexbox)
+7. [CSS Grid](https://github.com/stefaniedev/freecodecamp-coursework/wiki/CSS-Grid)
 8. [Responsive Web Design Projects](https://github.com/stefaniedev/freecodecamp-coursework/wiki/Responsive-Web-Design-Projects)
 
 ## Javascript Algorithms And Data Structures Certification
