@@ -8,7 +8,7 @@
 [CodePen](https://codepen.io/stefaniedev/)
 
 
-## [View the Source Code Files](https://github.com/stefaniedev/freecodecamp-coursework/tree/master/1-responsive-web-design-certification/responsive-web-design-projects)
+## [View the Source Code Files](https://github.com/stefaniedev/freecodecamp-coursework/tree/master/1-responsive-web-design-certification/8-responsive-web-design-projects)
 
 ## [Build a Tribute Page](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/1-build-a-tribute-page/)
 
