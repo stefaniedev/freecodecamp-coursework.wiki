@@ -7,7 +7,7 @@
 5. [Responsive Web Design Principles](https://github.com/stefaniedev/freecodecamp-coursework/wiki/Responsive-Web-Design-Principles)
 6. [CSS Flexbox]()
 7. [CSS Grid]()
-8. [Responsive Web Design Projects]()
+8. [Responsive Web Design Projects](https://github.com/stefaniedev/freecodecamp-coursework/wiki/Responsive-Web-Design-Projects)
 
 ## Javascript Algorithms And Data Structures Certification
 1. [Basic JavaScript]()
