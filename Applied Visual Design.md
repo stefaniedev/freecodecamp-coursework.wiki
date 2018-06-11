@@ -949,12 +949,12 @@ Change the `position` of the h2 to relative, and use a CSS offset to move it 15 
 
 
 ## Move a Relatively Positioned Element with CSS Offsets
-The CSS offsets of `top` or `bottom`, and `left` or `right` tell the browser how far to offset an item relative to where it would sit in the normal flow of the document. You're offsetting an element away from a given spot, which moves the element away from the referenced side (effectively, the opposite direction). As you saw in the last challenge, using the top offset moved the h2 downwards. Likewise, using a left offset moves an item to the right.
+The CSS offsets of `top` or `bottom`, and `left` or `right` tell the browser how far to offset an item relative to where it would sit in the normal flow of the document. You're offsetting an element away from a given spot, which moves the element away from the referenced side (effectively, the opposite direction). As you saw in the last challenge, using the `top` offset moved the h2 downwards. Likewise, using a `left` offset moves an item to the right.
 
 Use CSS offsets to move the h2 15 pixels to the right and 10 pixels up.
 
-Your code should use a CSS offset to relatively position the h2 10px upwards. In other words, move it 10px away from the bottom of where it normally sits.
-Your code should use a CSS offset to relatively position the h2 15px towards the right. In other words, move it 15px away from the left of where it normally sits.
+- [x] Your code should use a CSS offset to relatively position the h2 10px upwards. In other words, move it 10px away from the bottom of where it normally sits.
+- [x] Your code should use a CSS offset to relatively position the h2 15px towards the right. In other words, move it 15px away from the left of where it normally sits.
 
 ```
 <head>
@@ -1484,7 +1484,7 @@ One way to add texture and interest to a background and have it stand out more i
 
 Using the url of `https://i.imgur.com/MJAkxbh.png`, set the `background` of the whole page with the body selector.
 
-Your body element should have a `background` property set to a `url()` with the given link.
+- [x] Your body element should have a `background` property set to a `url()` with the given link.
 
 
 ```
@@ -1538,11 +1538,11 @@ Increase the size of the element with the `id` of `ball2` to 1.5 times its origi
 The `transform` property has a variety of functions that lets you scale, move, rotate, skew, etc., your elements. When used with pseudo-classes such as `:hover` that specify a certain state of an element, the `transform` property can easily add interactivity to your elements.
 
 Here's an example to scale the paragraph elements to 2.1 times their original size when a user hovers over them:
-
+```
 p:hover {
 transform: scale(2.1);
 }
-
+```
 Add a CSS rule for the `hover` state of the div and use the `transform` property to scale the div element to 1.1 times its original size when a user hovers over it.
 
 - [x] The size of the div element should scale 1.1 times when the user hovers over it.
@@ -1606,7 +1606,7 @@ Given that the `skewX()` function skews the selected element along the X-axis by
 
 Skew the element with the `id` of `top` -10 degrees along the Y-axis by using the `transform` property.
 
-The element with `id top` should be skewed by -10 degrees along its Y-axis.
+- [x] The element with `id top` should be skewed by -10 degrees along its Y-axis.
 
 ```
 <style>
@@ -2443,4 +2443,3 @@ Change value of the `animation-timing-function` of the element with the `id` of 
 <div class="balls" id="blue"></div>
 <div class="balls" id="green"></div>
 ```
-

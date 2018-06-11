@@ -43,7 +43,7 @@ For images with a caption, you may still want to include `alt` text, since it he
 Camper Cat has coded a skeleton page for the blog part of his website. He's planning to add a visual break between his two articles with a decorative image of a samurai sword. Add an `alt` attribute to the img tag and set it to an empty string. (Note that the image `src` doesn't link to an actual file - don't worry that there are no swords showing in the display.)
 
 - [x] Your img tag should have an `alt` attribute.
-The `alt` attribute should be set to an empty string.
+- [x] The `alt` attribute should be set to an empty string.
 
 ```
 <h1>Deep Thoughts with Master Camper Cat</h1>
@@ -74,11 +74,8 @@ One final point, each page should always have one (and only one) h1 element, whi
 
 Camper Cat wants a page on his site dedicated to becoming a ninja. Help him fix the headings so his markup gives semantic meaning to the content, and shows the proper parent-child relationships of his sections. Change all the h5 tags to the proper heading level to indicate they are subsections of the h2 ones.
 
-Run the Tests
-Reset All Code
-Ask for help
-Your code should have six h3 tags.
-Your code should not have any h5 tags.
+- [x] Your code should have six h3 tags.
+- [x] Your code should not have any h5 tags.
 
 ```
 <h1>How to Become a Ninja</h1>
@@ -316,16 +313,13 @@ Time to take a break from Camper Cat and meet fellow camper Zersiax (@zersiax), 
 Note
 The audio clip may sound fast and be difficult to understand, but that is a normal speed for screen reader users.
 
-Run the Tests
-Reset All Code
-Ask for help
-Your code should have one audio tag.
-Make sure your audio element has a closing tag.
-The audio tag should have the controls attribute.
-Your code should have one source tag.
-Your source tag should be inside the audio tags.
-The value for the src attribute on the source tag should match the link in the instructions exactly.
-Your code should include a type attribute on the source tag with a value of audio/mpeg.
+- [x] Your code should have one `audio` tag.
+- [x] Make sure your `audio` element has a closing tag.
+- [x] The `audio` tag should have the `controls` attribute.
+- [x] Your code should have one `source` tag.
+- [x] Your `source` tag should be inside the `audio` tags.
+- [x] The value for the `src` attribute on the `source` tag should match the link in the instructions exactly.
+- [x] Your code should include a `type` attribute on the `source` tag with a value of `audio/mpeg`.
 
 ```
 <body>
@@ -966,7 +960,7 @@ Camper Cat created a new survey to collect information about his users. He knows
 ## Use tabindex to Specify the Order of Keyboard Focus for Several Elements
 The `tabindex` attribute also specifies the exact tab order of elements. This is achieved when the value of the attribute is set to a positive number of 1 or higher.
 
-Setting a `tabindex="1"` will bring keyboard focus to that element first. Then it cycles through the sequence of specified tabindex values (2, 3, etc.), before moving to default and `tabindex="0"` items.
+Setting a `tabindex="1"` will bring keyboard focus to that element first. Then it cycles through the sequence of specified `tabindex` values (2, 3, etc.), before moving to default and `tabindex="0"` items.
 
 It's important to note that when the tab order is set this way, it overrides the default order (which uses the HTML source). This may confuse users who are expecting to start navigation from the top of the page. This technique may be necessary in some circumstances, but in terms of accessibility, take care before applying it.
 
@@ -1012,4 +1006,3 @@ Camper Cat has a search field on his Inspirational Quotes page that he plans to 
   <footer>&copy; 2016 Camper Cat</footer>
 </body>
 ```
-
