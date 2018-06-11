@@ -13,5 +13,5 @@ Here you will find all of the challenges and my solutions laid out in an organiz
 [CodePen](https://codepen.io/stefaniedev/)
 
 
-# ⚠️ WARNING:
+# ⚠️ WARNING! ⚠️
 SPOILERS AND CODE SOLUTIONS AHEAD! PROCEED WITH CAUTION.
