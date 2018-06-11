@@ -2,6 +2,7 @@
 
 ## Thanks for visiting my FreeCodeCamp Coursework Wiki!
 Feel free to fork & contribute if you see any errors!
+
 -- Coded with 💗 by Stefanie Feltman
 
 ## Social Media
@@ -10,7 +11,9 @@ Feel free to fork & contribute if you see any errors!
 [LinkedIn](https://www.linkedin.com/in/stefaniefeltman/) |
 [Twitter](https://twitter.com/stefaniedev) |
 [CodePen](https://codepen.io/stefaniedev/)
-___
-New to Git? You may find these links useful:
+
+## New to Git?
+
+You may find these links useful:
 
 [How to use Git](http://jlord.us/git-it/) | [Git Basics](https://gist.github.com/blackfalcon/8428401) | [How to Contribute](https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project)
