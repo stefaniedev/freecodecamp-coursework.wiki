@@ -332,7 +332,7 @@ The tweet embed `header` and `footer` used the `flex-direction` property earlier
 
 Add the CSS property `flex-direction` to the header's `.profile-name` element and set the value to `column`.
 
-The `.profile-name` element should have a `flex-direction` property set to `column`.
+- [x] The `.profile-name` element should have a `flex-direction` property set to `column`.
 
 ```
 <style>
@@ -809,46 +809,210 @@ Add the CSS property `flex-shrink` to both `#box-1` and `#box-2`. Give `#box-1` 
 - [x] The `#box-2` element should have the `flex-shrink` property set to a value of `2`.
 
 ```
-
+<style>
+  #box-container {
+    display: flex;
+    height: 500px;
+  }
+  #box-1 {
+    background-color: dodgerblue;
+    width: 100%;
+    height: 200px;
+    flex-shrink: 1;
+  }
+  #box-2 {
+    background-color: orangered;
+    width: 100%;
+    height: 200px;
+    flex-shrink: 2;
+  }
+</style>
+<div id="box-container">
+  <div id="box-1"></div>
+  <div id="box-2"></div>
+</div>
 ```
 
 
 ## Use the flex-grow Property to Expand Items
+The opposite of `flex-shrink` is the `flex-grow` property. Recall that `flex-shrink` controls the size of the items when the container shrinks. The `flex-grow` property controls the size of items when the parent container expands.
 
+Using a similar example from the last challenge, if one item has a `flex-grow` value of `1` and the other has a `flex-grow` value of `3`, the one with the value of `3` will grow three times as much as the other.
+
+
+Add the CSS property `flex-grow` to both `#box-1` and `#box-2`. Give `#box-1` a value of `1` and `#box-2` a value of `2`.
+
+- [x] The `#box-1` element should have the `flex-grow` property set to a value of `1`.
+- [x] The `#box-2` element should have the `flex-grow` property set to a value of `2`.
 
 ```
-
+<style>
+  #box-container {
+    display: flex;
+    height: 500px;
+  }
+  #box-1 {
+    background-color: dodgerblue;
+    height: 200px;
+    flex-grow: 1;
+  }
+  #box-2 {
+    background-color: orangered;
+    height: 200px;
+    flex-grow: 2;
+  }
+</style>
+<div id="box-container">
+  <div id="box-1"></div>
+  <div id="box-2"></div>
+</div>
 ```
 
 
 ## Use the flex-basis Property to Set the Initial Size of an Item
+The `flex-basis` property specifies the initial size of the item before CSS makes adjustments with `flex-shrink` or `flex-grow`.
 
+The units used by the `flex-basis` property are the same as other size properties (`px`, `em`, `%`, etc.). The value auto sizes items based on the content.
+
+
+Set the initial size of the boxes using `flex-basis`. Add the CSS property `flex-basis` to both `#box-1` and `#box-2`. Give #box-1 a value of `10em` and `#box-2` a value of `20em`.
+
+- [x] The `#box-1` element should have a `flex-basis` property.
+- [x] The `#box-1` element should have a `flex-basis` value of `10em`.
+- [x] The `#box-2` element should have the `flex-basis` property.
+- [x] The `#box-2` element should have a `flex-basis` value of `20em`.
 
 ```
-
+<style>
+  #box-container {
+    display: flex;
+    height: 500px;
+  }
+  #box-1 {
+    background-color: dodgerblue;
+    height: 200px;
+    flex-basis: 10em;
+  }
+  #box-2 {
+    background-color: orangered;
+    height: 200px;
+    flex-basis: 20em;
+  }
+</style>
+<div id="box-container">
+  <div id="box-1"></div>
+  <div id="box-2"></div>
+</div>
 ```
 
 
 ## Use the flex Shorthand Property
+There is a shortcut available to set several flex properties at once. The `flex-grow`, `flex-shrink`, and `flex-basis` properties can all be set together by using the `flex` property.
 
+For example, `flex: 1 0 10px;` will set the item to `flex-grow: 1;`, `flex-shrink: 0;`, and `flex-basis: 10px;`.
+
+The default property settings are `flex: 0 1 auto;`.
+
+
+Add the CSS property `flex` to both `#box-1` and `#box-2`. Give `#box-1` the values so its `flex-grow` is `2`, its `flex-shrink` is `2`, and its `flex-basis` is `150px`. Give `#box-2` the values so its `flex-grow` is `1`, its `flex-shrink` is `1`, and its `flex-basis` is `150px`.
+
+These values will cause `#box-1` to grow to fill the extra space at twice the rate of `#box-2` when the container is greater than 300px and shrink at twice the rate of `#box-2` when the container is less than 300px. 300px is the combined size of the flex-basis values of the two boxes.
+
+- [x] The `#box-1` element should have the `flex` property set to a value of `2 2 150px`.
+- [x] The `#box-2` element should have the flex property set to a value of `1 1 150px`.
+- [x] Your code should use the `flex` property for `#box-1` and `#box-2`.
 
 ```
-
+<style>
+  #box-container {
+    display: flex;
+    height: 500px;
+  }
+  #box-1 {
+    background-color: dodgerblue;
+    flex: 2 2 150px;
+    height: 200px;
+  }
+  #box-2 {
+    background-color: orangered;
+    flex: 1 1 150px;
+    height: 200px;
+  }
+</style>
+<div id="box-container">
+  <div id="box-1"></div>
+  <div id="box-2"></div>
+</div>
 ```
 
 
 ## Use the order Property to Rearrange Items
+The `order` property is used to tell CSS the order of how flex items appear in the flex container. By default, items will appear in the same order they come in the source HTML. The property takes numbers as values, and negative numbers can be used.
 
+
+Add the CSS property `order` to both `#box-1` and `#box-2`. Give `#box-1` a value of `2` and give `#box-2` a value of `1`.
+
+- [x] The `#box-1` element should have the `order` property set to a value of `2`.
+- [x] The `#box-2` element should have the `order` property set to a value of `1`.
 
 ```
-
+<style>
+  #box-container {
+    display: flex;
+    height: 500px;
+  }
+  #box-1 {
+    background-color: dodgerblue;
+    order: 2;
+    height: 200px;
+    width: 200px;
+  }
+  #box-2 {
+    background-color: orangered;
+    order: 1;
+    height: 200px;
+    width: 200px;
+  }
+</style>
+<div id="box-container">
+  <div id="box-1"></div>
+  <div id="box-2"></div>
+</div>
 ```
 
 
 ## Use the align-self Property
+The final property for flex items is `align-self`. This property allows you to adjust each item's alignment individually, instead of setting them all at once. This is useful since other common adjustment techniques using the CSS properties `float`, `clear`, and `vertical-align` do not work on flex items.
 
+`align-self` accepts the same values as `align-items` and will override any value set by the `align-items` property.
+
+
+Add the CSS property `align-self` to both `#box-1` and `#box-2`. Give `#box-1` a value of `center` and give `#box-2` a value of `flex-end`.
+
+- [x] The `#box-1` element should have the `align-self` property set to a value of `center`.
+- [x] The `#box-2` element should have the `align-self` property set to a value of `flex-end`.
 
 ```
-
+<style>
+  #box-container {
+    display: flex;
+    height: 500px;
+  }
+  #box-1 {
+    background-color: dodgerblue;
+    align-self: center;
+    height: 200px;
+    width: 200px;
+  }
+  #box-2 {
+    background-color: orangered;
+    align-self: flex-end;
+    height: 200px;
+    width: 200px;
+  }
+</style>
+<div id="box-container">
+  <div id="box-1"></div>
+  <div id="box-2"></div>
+</div>
 ```
-
