@@ -9,3 +9,6 @@ Welcome to the FreeCodeCamp Coursework wiki! Here you will find all of the chall
 [LinkedIn](https://www.linkedin.com/in/stefaniefeltman/) |
 [Twitter](https://twitter.com/stefaniedev) |
 [CodePen](https://codepen.io/stefaniedev/)
+
+
+# ⚠️⚠️ WARNING: SPOILERS AND CODE SOLUTIONS AHEAD! ⚠️⚠️ 
