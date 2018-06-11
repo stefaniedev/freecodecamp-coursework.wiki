@@ -11,4 +11,6 @@ Welcome to the FreeCodeCamp Coursework wiki! Here you will find all of the chall
 [CodePen](https://codepen.io/stefaniedev/)
 
 
-# ⚠️⚠️ WARNING: SPOILERS AND CODE SOLUTIONS AHEAD! ⚠️⚠️ 
+# ⚠️⚠️ WARNING: ⚠️⚠️
+# SPOILERS AND CODE SOLUTIONS AHEAD!
+# PROCEED WITH CAUTION
