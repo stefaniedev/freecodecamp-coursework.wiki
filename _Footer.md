@@ -16,4 +16,4 @@ Feel free to fork & contribute if you see any errors!
 
 You may find these links useful:
 
-[How to use Git](http://jlord.us/git-it/) | [Git Basics](https://gist.github.com/blackfalcon/8428401) | [How to Contribute](https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project)
+[How to use Git](http://jlord.us/git-it/) | [Git Basics](https://gist.github.com/blackfalcon/8428401) | [How to Fork & Contribute](https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project)
