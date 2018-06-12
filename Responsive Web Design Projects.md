@@ -23,26 +23,30 @@
 - [x] User Story #6: I should see an element with a corresponding `id="tribute-info"`, which contains textual content describing the subject of the tribute page.
 - [x] User Story #7: I should see an a element with a corresponding `id="tribute-link"`, which links to an outside site that contains additional information about the subject of the tribute page. HINT: You must give your element an attribute of target and set it to `_blank` in order for your link to open in a new tab (i.e. `target="_blank"`).
 - [x] User Story #8: The `img` element should responsively resize, relative to the `width` of its parent element, without exceeding its original size.
-* You can build your project by forking [this CodePen pen](http://codepen.io/freeCodeCamp/pen/MJjpwO). Or you can use this CDN link to run the tests in any environment you like: https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js.
+* You can build your project by forking [this CodePen pen](http://codepen.io/freeCodeCamp/pen/MJjpwO). Or you can use this CDN link to run the tests in any environment you like: `https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js`.
 * Once you're done, submit the URL to your working project with all its tests passing.
 * Remember to use the Read-Search-Ask method if you get stuck.
 
-View the Tribute Page:
-[GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/1-build-a-tribute-page/) | [CodePen](https://codepen.io/stefaniedev/pen/QQdEEz)
+Solution:
+[GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/1-build-a-tribute-page/) | [CodePen](https://codepen.io/stefaniedev/pen/MXmxPd)
 
 
 ## Build a Survey Form
-View the Survey Form:
+
+Solution:
 [GitHub]() | [CodePen]()
 
 ## Build a Product Landing Page
-View the Product Landing Page:
+
+Solution:
 [GitHub]() | [CodePen]()
 
 ## Build a Technical Documentation Page
-View the Technical Documentation Page:
+
+Solution:
 [GitHub]() | [CodePen]()
 
 ## Build a Personal Portfolio Webpage
-View the Portfolio Webpage:
+
+Solution:
 [GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/5-build-a-personal-portfolio-webpage/) | [CodePen](https://codepen.io/stefaniedev/pen/MVWEBw)
