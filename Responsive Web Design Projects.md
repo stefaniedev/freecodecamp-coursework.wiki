@@ -79,7 +79,7 @@ Solution:
 * Remember to use the Read-Search-Ask method if you get stuck.
 
 Solution:
-[GitHub]() | [CodePen]() | [Source Code]()
+[GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/3-build-a-product-landing-page/index.html) | [CodePen]() | [Source Code]()
 
 ## Build a Technical Documentation Page
 
