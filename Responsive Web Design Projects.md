@@ -54,6 +54,7 @@ Jump to [solution](#survey)
 * You can build your project by forking [this CodePen pen](http://codepen.io/freeCodeCamp/pen/MJjpwO). Or you can use this CDN link to run the tests in any environment you like: `https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js`.
 * Once you're done, submit the URL to your working project with all its tests passing.
 * Remember to use the Read-Search-Ask method if you get stuck.
+
 <a name="survey"></a>
 Solution:
 [GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/2-build-a-survey-form/index.html) | [CodePen](https://codepen.io/stefaniedev/pen/NzjmPo) | [Source Code](https://github.com/stefaniedev/freecodecamp-coursework/tree/master/1-responsive-web-design-certification/8-responsive-web-design-projects/2-build-a-survey-form)
@@ -81,6 +82,7 @@ Jump to [solution](#product)
 * You can build your project by forking [this CodePen pen](http://codepen.io/freeCodeCamp/pen/MJjpwO). Or you can use this CDN link to run the tests in any environment you like: `https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js`.
 * Once you're done, submit the URL to your working project with all its tests passing.
 * Remember to use the Read-Search-Ask method if you get stuck.
+
 <a name="product"></a>
 Solution:
 [GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/3-build-a-product-landing-page/index.html) | [CodePen]() | [Source Code]()
@@ -99,6 +101,7 @@ Jump to [solution](#portfolio)
 * You can build your project by forking [this CodePen pen](http://codepen.io/freeCodeCamp/pen/MJjpwO). Or you can use this CDN link to run the tests in any environment you like: `https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js`.
 * Once you're done, submit the URL to your working project with all its tests passing.
 * Remember to use the Read-Search-Ask method if you get stuck.
+
 <a name="portfolio"></a>
 Solution:
 [GitHub](https://stefaniedev.github.io/freecodecamp-coursework/1-responsive-web-design-certification/8-responsive-web-design-projects/5-build-a-personal-portfolio-webpage/) | [CodePen](https://codepen.io/stefaniedev/pen/MVWEBw) | [Source Code](https://github.com/stefaniedev/freecodecamp-coursework/tree/master/1-responsive-web-design-certification/8-responsive-web-design-projects/5-build-a-personal-portfolio-webpage)
