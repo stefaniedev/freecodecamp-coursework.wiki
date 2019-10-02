@@ -1,4 +1,4 @@
-[Scroll to Top](#top) | [Wiki Home Page](https://github.com/stefaniedev/freecodecamp-coursework/wiki)
+[Scroll to Top]() | [Wiki Home Page](https://github.com/stefaniedev/freecodecamp-coursework/wiki)
 
 ## Thanks for visiting my FreeCodeCamp Coursework Wiki!
 Feel free to fork & contribute if you see any errors!
