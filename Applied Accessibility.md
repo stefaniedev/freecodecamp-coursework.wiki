@@ -1,5 +1,3 @@
--- Coded with 💗 by Stefanie Feltman
-
 ## Social Media
 [FreeCodeCamp](https://www.freecodecamp.org/stefaniedev) |
 [GitHub](https://github.com/stefaniedev) |
