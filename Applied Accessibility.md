@@ -1,11 +1,3 @@
-## Social Media
-[FreeCodeCamp](https://www.freecodecamp.org/stefaniedev) |
-[GitHub](https://github.com/stefaniedev) |
-[LinkedIn](https://www.linkedin.com/in/stefaniefeltman/) |
-[Twitter](https://twitter.com/stefaniedev) |
-[CodePen](https://codepen.io/stefaniedev/)
-
-
 ## Add a Text Alternative to Images for Visually Impaired Accessibility
 It's likely you've seen an `alt` attribute on an img tag in other challenges. `Alt` text describes the content of the image and provides a text-alternative. This helps in case the image fails to load or can't be seen by a user. It's also used by search engines to understand what an image contains to include it in search results. Here's an example:
 

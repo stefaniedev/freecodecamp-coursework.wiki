@@ -1,11 +1,3 @@
-## Social Media
-[FreeCodeCamp](https://www.freecodecamp.org/stefaniedev) |
-[GitHub](https://github.com/stefaniedev) |
-[LinkedIn](https://www.linkedin.com/in/stefaniefeltman/) |
-[Twitter](https://twitter.com/stefaniedev) |
-[CodePen](https://codepen.io/stefaniedev/)
-
-
 ## Create Your First CSS Grid
 Turn any HTML element into a grid container by setting its `display` property to `grid`. This gives you the ability to use all the other properties associated with CSS Grid.
 

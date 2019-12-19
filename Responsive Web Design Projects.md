@@ -1,11 +1,3 @@
-## Social Media
-[FreeCodeCamp](https://www.freecodecamp.org/stefaniedev) |
-[GitHub](https://github.com/stefaniedev) |
-[LinkedIn](https://www.linkedin.com/in/stefaniefeltman/) |
-[Twitter](https://twitter.com/stefaniedev) |
-[CodePen](https://codepen.io/stefaniedev/)
-
-
 ## Build a Tribute Page
 Jump to [solution](#tribute)
 * Objective: Build a CodePen.io app that is functionally similar to this: https://codepen.io/freeCodeCamp/full/zNqgVx.
